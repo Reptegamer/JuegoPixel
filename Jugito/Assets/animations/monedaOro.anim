@@ -21,6 +21,7 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
+<<<<<<<< HEAD:Jugito/Assets/animations/monedaOro.anim
       value: {fileID: 2968807334635715527, guid: 1867c8c60120ef54e8a717c82c4f5c6d, type: 3}
     - time: 0.33333334
       value: {fileID: -3394750376242951081, guid: 1867c8c60120ef54e8a717c82c4f5c6d, type: 3}
@@ -30,6 +31,17 @@ AnimationClip:
       value: {fileID: -4213071568716273475, guid: 1867c8c60120ef54e8a717c82c4f5c6d, type: 3}
     - time: 1.3333334
       value: {fileID: 2968807334635715527, guid: 1867c8c60120ef54e8a717c82c4f5c6d, type: 3}
+========
+      value: {fileID: -5687920373511966843, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+    - time: 0.25
+      value: {fileID: -9040941219116332407, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+    - time: 0.5
+      value: {fileID: 2647308393948956852, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+    - time: 0.75
+      value: {fileID: -1843549107833539648, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+    - time: 1
+      value: {fileID: -5687920373511966843, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+>>>>>>>> fix-monedas:Jugito/Assets/animaciones/monedaOro.anim
     attribute: m_Sprite
     path: 
     classID: 212
@@ -52,17 +64,29 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
+<<<<<<<< HEAD:Jugito/Assets/animations/monedaOro.anim
     - {fileID: 2968807334635715527, guid: 1867c8c60120ef54e8a717c82c4f5c6d, type: 3}
     - {fileID: -3394750376242951081, guid: 1867c8c60120ef54e8a717c82c4f5c6d, type: 3}
     - {fileID: 848112475017961772, guid: 1867c8c60120ef54e8a717c82c4f5c6d, type: 3}
     - {fileID: -4213071568716273475, guid: 1867c8c60120ef54e8a717c82c4f5c6d, type: 3}
     - {fileID: 2968807334635715527, guid: 1867c8c60120ef54e8a717c82c4f5c6d, type: 3}
+========
+    - {fileID: -5687920373511966843, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+    - {fileID: -9040941219116332407, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+    - {fileID: 2647308393948956852, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+    - {fileID: -1843549107833539648, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+    - {fileID: -5687920373511966843, guid: 9176b09a9532f534b88e56778658ed78, type: 3}
+>>>>>>>> fix-monedas:Jugito/Assets/animaciones/monedaOro.anim
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
+<<<<<<<< HEAD:Jugito/Assets/animations/monedaOro.anim
     m_StopTime: 1.35
+========
+    m_StopTime: 1.0166667
+>>>>>>>> fix-monedas:Jugito/Assets/animaciones/monedaOro.anim
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
